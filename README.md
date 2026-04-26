@@ -132,7 +132,7 @@ Sinhala-Character-Recognition-KNN/
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/Sinhala-Character-Recognition-KNN.git
+git clone https://https://github.com/Sanjula2003/Sinhala-Character-Recognition-KNN
 ```
 
 ## 2. Navigate to Project Folder
